@@ -1,0 +1,255 @@
+[
+  {
+    "filename": "1__1_.jpeg",
+    "vendor": "K-PowerNet LLC",
+    "invoice_number": "PS-INV106056",
+    "invoice_date": "March 4, 2026",
+    "due_date": "April 3, 2026",
+    "payment_terms": "Net 30",
+    "bill_to": {
+      "name": "Schreiber Foods",
+      "attn": "Telecom",
+      "address": "400 North Washington Street, Green Bay, WI 54301"
+    },
+    "vendor_address": "500 S. KAMO Drive, PO 577, Vinita, OK 74301",
+    "vendor_contact": {
+      "phone": "918-256-5551",
+      "email": "KPNBilling@KAMOPower.com"
+    },
+    "billing_period": "March 2026",
+    "line_items": [
+      {
+        "no": "INET01004105",
+        "description": "SCHREIBER 100MB DIA - DDN_030123",
+        "invoice_date": "03/04/26",
+        "amount_including_tax": 250.00
+      }
+    ],
+    "subtotal": 250.00,
+    "total_tax": 0.00,
+    "total_amount_including_tax": 250.00
+  },
+  {
+    "filename": "2.jpeg",
+    "vendor": "First Digital",
+    "account_number": "12388",
+    "invoice_number": "00937032-1",
+    "invoice_date": "03/01/26",
+    "due_date": "03/31/26",
+    "bill_to": {
+      "name": "Schreiber Foods",
+      "address": "400 N. Washington St., Green Bay, Wisconsin 54301"
+    },
+    "account_history": {
+      "amount_of_last_statement": 1360.81,
+      "payments_received": -1360.81,
+      "past_due_balance": 0.00
+    },
+    "current_charges": {
+      "monthly_charges": 1219.90,
+      "usage_charges": 0.00,
+      "taxes": 140.91,
+      "total_current_charges": 1360.81
+    },
+    "total_due_by_03_31_26": 1360.81,
+    "total_due_after_04_01_26": 1381.22,
+    "send_payment_to": "FirstDigital, PO Box 849746, Los Angeles, CA 90084-9746"
+  },
+  {
+    "filename": "3.jpeg",
+    "vendor": "Cox Business",
+    "account_number": "001 8501 198470101",
+    "cox_pin": "1379",
+    "bill_date": "March 06, 2026",
+    "service_address": "2122 S Hardy Dr, Tempe, AZ 85282-1910",
+    "bill_to": {
+      "name": "Schreiber Foods, Inc.",
+      "attn": "IT Department",
+      "address": "400 N Washington St, Green Bay WI 54301-5111"
+    },
+    "account_summary": {
+      "previous_balance": 523.75,
+      "payment_received_feb_19": -523.75,
+      "remaining_previous_balance": 0.00,
+      "new_charges_period": "Mar 6, 2026 - Apr 5, 2026",
+      "internet": 521.32,
+      "taxes_fees_surcharges": 2.43,
+      "new_charges_total": 523.75
+    },
+    "total_due_by": "Mar 31, 2026",
+    "total_due_amount": 523.75,
+    "page": "1 of 6"
+  },
+  {
+    "filename": "4.jpeg",
+    "vendor": "IntelePeer",
+    "invoice_number": "INV00536839",
+    "invoice_date": "02/28/2026",
+    "customer_number": "SAP-1017775",
+    "payment_terms": "Net 30",
+    "invoice_due_date": "03/30/2026",
+    "billing_period": "02/01/2026 - 02/28/2026",
+    "cdr_reference": "450047",
+    "bill_to": {
+      "name": "Schreiber Foods",
+      "address": "400 N Washington St, Green, Wisconsin 54307"
+    },
+    "line_items_cloud": [
+      {"product_id": "10000002", "description": "Inbound-Telephone Number per Month", "unit": 3955, "unit_price": 0.170, "total_charge": 672.35},
+      {"product_id": "10000006", "description": "Inbound-Caller ID/Name Deliv per Month", "unit": 152, "unit_price": 0.580, "total_charge": 88.16},
+      {"product_id": "10000013", "description": "Toll Free-Telephone Number per Month", "unit": 76, "unit_price": 0.170, "total_charge": 12.92},
+      {"product_id": "10000029", "description": "Enhanced 911 per DID per Month (Dom US)", "unit": 441, "unit_price": 1.730, "total_charge": 762.93},
+      {"product_id": "10000052", "description": "Atmosphere Connect #3", "unit": 1, "unit_price": 625.000, "total_charge": 625.00},
+      {"product_id": "10000292", "description": "Atmosphere Connect #1", "unit": 1, "unit_price": 250.000, "total_charge": 250.00},
+      {"product_id": "10000378", "description": "Toll Free Inbound Usage", "unit": 11.53, "unit_price": 1.000, "total_charge": 11.53},
+      {"product_id": "10000388", "description": "Premium Termination", "unit": 349.99, "unit_price": 1.000, "total_charge": 349.99},
+      {"product_id": "10000424", "description": "DID Inbound Usage", "unit": 748.97, "unit_price": 1.000, "total_charge": 748.97},
+      {"product_id": "89999999", "description": "Minimum Usage Guarantee - Monthly", "unit": 852.76, "unit_price": 1.000, "total_charge": 852.76}
+    ],
+    "cloud_subtotal": 4374.61,
+    "surcharges_and_taxes": [
+      {"product_id": "80000300", "description": "Sales and Telephony Taxes for Telecom", "total_charge": 374.35},
+      {"product_id": "80000100", "description": "IntelePeer Cloud Federal and State Surcharges", "total_charge": 157.00},
+      {"product_id": "80000301", "description": "Emergency Services Taxes and Fees", "total_charge": 201.34}
+    ],
+    "surcharges_subtotal": 732.69,
+    "total_current_period_charges": 4374.61,
+    "total_current_period_taxes": 0.00,
+    "invoice_credits_applied": 0.00,
+    "total_payments_applied": 0.00,
+    "invoice_balance": 5107.30
+  },
+  {
+    "filename": "5.jpeg",
+    "vendor": "Brightspeed",
+    "invoice_number": "430000831799",
+    "account_name": "SCHREIBER FOODS, INC",
+    "account_number": "313741152",
+    "bill_date": "March 04, 2026",
+    "page": "1 of 10",
+    "vendor_address": "P.O. Box 2677, Fayetteville, NC 28302-2677",
+    "payment_summary": {
+      "previous_balance": 389.41,
+      "less_payments": 389.41,
+      "payment_received_feb_19": -389.41,
+      "balance": 0.00
+    },
+    "total_adjustments": 0.00,
+    "current_charge_summary": {
+      "monthly_charges": 336.84,
+      "one_time_charges": 0.00,
+      "usage_charges": 0.00,
+      "discount": 0.00,
+      "late_fee": 0.00,
+      "adjustments": 0.00,
+      "taxes_fees_surcharges": 52.57,
+      "total_current_charges": 389.41
+    },
+    "due_date": "Apr. 02, 2026",
+    "amount_due": 389.41,
+    "bill_to": {
+      "name": "Schreiber Foods, Inc",
+      "address": "400 N Washington St Attn Telecom Department, Green Bay WI 54301-5111"
+    }
+  },
+  {
+    "filename": "6.jpeg",
+    "vendor": "Comcast Business",
+    "account_number": "708772078",
+    "invoice_number": "001003690153",
+    "billing_date": "Mar 16, 2026",
+    "services_from": "Mar 15, 2026 to Apr 14, 2026",
+    "page": "1 of 3",
+    "bill_to": {
+      "name": "Schreiber Foods",
+      "address": "208 Dykeman Rd, Shippensburg, PA 17257"
+    },
+    "bill_summary": {
+      "previous_balance": 1104.75,
+      "payment_received_mar_12_2026": -1104.75,
+      "balance_forward": 0.00,
+      "regular_monthly_charges": 1065.00,
+      "taxes_fees_other_charges": 39.75,
+      "new_charges": 1104.75
+    },
+    "amount_due_date": "Apr 15, 2026",
+    "amount_due": 1104.75
+  },
+  {
+    "filename": "7.jpeg",
+    "vendor": "Spectrum Business",
+    "invoice_number": "152914901031426",
+    "account_number": "152914901",
+    "invoice_date": "03/14/26",
+    "due_date": "04/13/26",
+    "security_code": "465070",
+    "bill_to": {
+      "name": "Schreiber Foods Inc",
+      "address": "400 N Washington St Ofc, Green Bay, WI 54301-5111"
+    },
+    "account_activity_period": "03/19/2026 through 04/18/2026",
+    "summary": {
+      "previous_statement_balance": 303.72,
+      "payments": -303.72,
+      "payment_02_17_2026": -149.09,
+      "payment_03_10_2026": -154.63,
+      "previous_statement_balance_subtotal": 0.00,
+      "adjustments": 0.00,
+      "prorated_charges": 0.00,
+      "recurring_charges": 110.00,
+      "one_time_charges": 0.00,
+      "taxes_fees_surcharges": 44.63,
+      "current_charges_subtotal": 154.63
+    },
+    "balance_due": 154.63
+  },
+  {
+    "filename": "8.jpeg",
+    "vendor": "Rise Broadband",
+    "account": "8137 30 008 0158994",
+    "customer_code": "8195",
+    "bill_cycle_dates": "03/20/26-04/19/26",
+    "page": "1 of 2",
+    "bill_to": {
+      "name": "Schreiber Foods (2180)",
+      "address": "PO Box 19009, Green Bay WI 54307-9009"
+    },
+    "service_address": "2180 W 6550 N, Enterprise, Smithfield, UT 84335-9677",
+    "service_period": "03/20/26-04/19/26",
+    "due_date": "03/20/2026",
+    "amount_due": 871.01,
+    "charge_summary": {
+      "previous_balance": 871.01,
+      "payment_02_19_2026": -871.01,
+      "unpaid_balance": 0.00,
+      "monthly_partial_service": 811.00,
+      "taxes_and_fees": 60.01,
+      "total_due": 871.01
+    }
+  },
+  {
+    "filename": "9.jpeg",
+    "vendor": "Metronet",
+    "account_number": "2104890",
+    "invoice_date": "03/14/2026",
+    "customer_name": "Schreiber Foods",
+    "page": "1 of 2",
+    "account_summary": {
+      "previous_balance": 284.90,
+      "applied_payments_and_credits": -284.90,
+      "outstanding_balance": 0.00
+    },
+    "new_charges": {
+      "fiber_speed_internet": 269.95,
+      "other_charges_and_credits": 4.95,
+      "new_charges_due": 274.90,
+      "due_if_paid_on_or_before": "April 04, 2026",
+      "if_paid_after_04_04_2026": 284.90
+    },
+    "total_charges_due": 274.90,
+    "bill_to": {
+      "name": "Schreiber Foods",
+      "address": "2924 Wyetta Dr, Beloit WI 53511-3964"
+    }
+  }
+]

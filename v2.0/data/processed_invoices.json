@@ -1,0 +1,14 @@
+[
+    {
+        "invoice_number": "PS-INV106056",
+        "vendor_name": "K-PowerNet LLC",
+        "invoice_date": "2026-03-04",
+        "total_amount": 250.00
+    },
+    {
+        "invoice_number": "00937032-1",
+        "vendor_name": "First Digital",
+        "invoice_date": "2026-03-01",
+        "total_amount": 1360.81
+    }
+]
